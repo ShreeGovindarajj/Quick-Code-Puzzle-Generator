@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quick Code Puzzle Generator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Quick Code Puzzle Generator</h1>
+    <section class="card" id="puzzle-area">
+      <div class="controls">
+        <button id="new-puzzle">Generate Random Puzzle</button>
+        <button id="show-solution">Show Solution</button>
+      </div>
+
+      <div id="puzzle"></div>
+
+      <label for="answer">Your answer (result for the given input):</label>
+      <input id="answer" type="text" placeholder="Type your answer (e.g. 42)"/>
+
+      <div class="actions">
+        <button id="submit-answer">Submit Answer</button>
+        <button id="try-again">Reset</button>
+      </div>
+
+      <div id="feedback" aria-live="polite"></div>
+    </section>
+
+    <footer class="note">
+      <p>Designed for quick practice: puzzles present a short description and a sample input. Provide the expected output for that input. (No code execution.)</p>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
